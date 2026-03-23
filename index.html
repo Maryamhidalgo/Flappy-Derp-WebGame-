@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flappy Derp</title>
+     
+     
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com"> <!--Le dice al navegador: "Empieza a establecer una conexión con fonts.googleapis.com lo antes posible." rel es la abreviación de “relationship”--> 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="css/style.css">
+    <script src="engine/main.js"></script>
+    <script src="engine/utils.js"></script>
+    <script src="engine/input.js"></script>
+    <script src="engine/audioplayer.js"></script>
+    <script src="engine/game.js"></script>
+    <script src="engine/ctx_utils.js"></script>
+    <script src="engine/gameobjects.js"></script>
+    <script src="engine/htmlmenu.js"></script>
+    <script src="src/flappyderp.js"></script>
+    <script src="src/FlappyMenu.js"></script>
+</head>
+<body>
+     <div id="container">
+        <canvas id="myCanvas" width="320" height="480"></canvas>
+         <div id="mainMenu">
+            <h1>Buzz 'n' Fly</h1>
+            <div class="menuButton" id="menuStart">Start</div>
+            <div class="menuButton" id="menuCredits">Credits</div>
+            <div id="credits">
+               <h2>Flappy Derp</h2>
+            <h3>Desarrollado por: Maryam Delfani Hidalgo</h3>
+            <p>Proyecto Final - Diseño Web Avanzado</p>
+            <p>UDIT - Universidad de Diseño y Tecnología</p>
+            <hr style="margin: 15px 0; border: 0; border-top: 1px solid rgba(255,255,255,0.3);">
+            <p>Mecánicas: JavaScript & HTML5 </p>
+            <p>Estilos: CSS3 con Animaciones</p>
+            </div>
+            
+        </div>
+        <div id ="GameOverMenu">
+            <h1>Game Over</h1>
+            <h2 id = "TopScore">999</h2>
+            <div class="menuButton" id="menuRestart">Restart</div>
+        </div>
+    </div>
+</body>
+</html>

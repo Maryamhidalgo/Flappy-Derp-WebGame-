@@ -1,0 +1,12 @@
+# Extensiones y configuración del editor
+.vscode/
+
+# Archivos de registro y errores
+*.log
+
+# Archivos invisibles del sistema (Mac/Windows)
+.DS_Store
+Thumbs.db
+
+# Dependencias (por si usas librerías en el futuro)
+node_modules/
